@@ -2,10 +2,10 @@
   {
     "darkreader" = buildMozillaXpiAddon {
       pname = "darkreader";
-      version = "4.9.136";
+      version = "4.9.137";
       addonId = "addon@darkreader.org";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5348824/darkreader-4.9.136.xpi";
-      sha256 = "56062910612e7dbc40420539a0b1b9e4b84b0997da5bc4e60e057dfaf0c1050c";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi";
+      sha256 = "3706da506ffde8c9f1d4da6bf75b63652d2a2745a597675a598a2e01c397fe3d";
       meta = with lib;
       {
         homepage = "https://darkreader.org/";
