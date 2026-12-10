@@ -48,8 +48,8 @@
     "type": "git"
   },
   "https://github.com/vicinaehq/extensions": {
-    "narHash": "sha256-XMuPu1ycx4aXiBuxwabMSAMYGhimZaEvfkPSf0GgneY=",
-    "rev": "85282aa0fee6a3b8563db89f1874833c9e33e231",
+    "narHash": "sha256-//dogaU02IhMXFgFOcyUfucN7O1zWzxvYGZbwUK7HjI=",
+    "rev": "c27cc657ec6a16f24c8b202bfbd3d9c600fdf632",
     "type": "git"
   },
   "https://github.com/vicinaehq/extensions_locked_bluetooth": {
