@@ -280,10 +280,10 @@
     };
     "zen-internet" = buildMozillaXpiAddon {
       pname = "zen-internet";
-      version = "3.2.0";
+      version = "4.0.0";
       addonId = "{91aa3897-2634-4a8a-9092-279db23a7689}";
-      url = "https://addons.mozilla.org/firefox/downloads/file/4854703/zen_internet-3.2.0.xpi";
-      sha256 = "78410e877277913f19bdcdf8ca138e08dff758fd8b9ed99d67c52681e581fd19";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5403386/zen_internet-4.0.0.xpi";
+      sha256 = "728d65c638c6a0c5d1b8b31fb68e38204b41839610c41328cdebc21435b42f6a";
       meta = with lib;
       {
         homepage = "https://www.sameerasw.com";
@@ -295,6 +295,7 @@
           "tabs"
           "webNavigation"
           "alarms"
+          "unlimitedStorage"
           "<all_urls>"
         ];
         platforms = platforms.all;
