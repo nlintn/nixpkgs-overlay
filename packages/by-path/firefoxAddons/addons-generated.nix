@@ -169,10 +169,10 @@
     };
     "video-downloadhelper" = buildMozillaXpiAddon {
       pname = "video-downloadhelper";
-      version = "10.7.9.2";
+      version = "10.7.27.2";
       addonId = "{b9db16a4-6edc-47ec-a1f4-b86292ed211d}";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5303327/video_downloadhelper-10.7.9.2.xpi";
-      sha256 = "e6ef7a98b4cda8c351678f7f983e74c9f266e8988ff64182ef95e5a6de7998a9";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5425583/video_downloadhelper-10.7.27.2.xpi";
+      sha256 = "7eb4d628b7be3c78a2e74495389af88b26fd57133726ea9d3b8abff5451182f8";
       meta = with lib;
       {
         homepage = "https://www.downloadhelper.net/";
