@@ -38,10 +38,10 @@
     };
     "keepassxc-browser" = buildMozillaXpiAddon {
       pname = "keepassxc-browser";
-      version = "1.10.4.1";
+      version = "1.10.5";
       addonId = "keepassxc-browser@keepassxc.org";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5078406/keepassxc_browser-1.10.4.1.xpi";
-      sha256 = "ae41157a3f017b0773abba2097d5b0056241631d0a38ad36d68d0b24b1a409c1";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5433959/keepassxc_browser-1.10.5.xpi";
+      sha256 = "9fd78c9a71d998fe66976db4baa51a65d317a2eb87075fb9040cebd3755710c1";
       meta = with lib;
       {
         homepage = "https://keepassxc.org/";
