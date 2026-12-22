@@ -38,10 +38,10 @@
     };
     "keepassxc-browser" = buildMozillaXpiAddon {
       pname = "keepassxc-browser";
-      version = "1.10.5";
+      version = "1.10.5.1";
       addonId = "keepassxc-browser@keepassxc.org";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5433959/keepassxc_browser-1.10.5.xpi";
-      sha256 = "9fd78c9a71d998fe66976db4baa51a65d317a2eb87075fb9040cebd3755710c1";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5444121/keepassxc_browser-1.10.5.1.xpi";
+      sha256 = "a75986b38f3872d237d88f49a12495226cdeccd1afe19211676d09857809ecbb";
       meta = with lib;
       {
         homepage = "https://keepassxc.org/";
@@ -92,10 +92,10 @@
     };
     "tabwrangler" = buildMozillaXpiAddon {
       pname = "tabwrangler";
-      version = "9.2.0";
+      version = "9.3.0";
       addonId = "{81b74d53-9416-4fb3-afa2-ab46684b253b}";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5282214/tabwrangler-9.2.0.xpi";
-      sha256 = "c38707052079b16c69014c8bef57b33f8ae6db0d4eba4f1ea706a5e8b337755b";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5447409/tabwrangler-9.3.0.xpi";
+      sha256 = "22b166f8e8e745b63d66761a47650a76577d3bcd0dab4a008f8b4293940b7ee6";
       meta = with lib;
       {
         homepage = "https://tabwrangler.com/";
