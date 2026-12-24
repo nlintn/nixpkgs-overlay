@@ -114,10 +114,10 @@
     };
     "ublock-origin" = buildMozillaXpiAddon {
       pname = "ublock-origin";
-      version = "1.78.0";
+      version = "1.78.2";
       addonId = "uBlock0@raymondhill.net";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5440433/ublock_origin-1.78.0.xpi";
-      sha256 = "47351e2b1a14e7843153a2b8a7dc16d58b9152348abbf81562b631c818d06c2d";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5456990/ublock_origin-1.78.2.xpi";
+      sha256 = "8e2ab7a53250b3543318fe5bf98c5017333296b5d24d6070add67142818d10fe";
       meta = with lib;
       {
         homepage = "https://github.com/gorhill/uBlock#ublock-origin";
@@ -154,16 +154,16 @@
     };
     "vicinae" = buildMozillaXpiAddon {
       pname = "vicinae";
-      version = "1.2.0";
+      version = "1.3.0";
       addonId = "firefox@vicinae.com";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5224510/vicinae-1.2.0.xpi";
-      sha256 = "a0ef790a2d1e749510ab953e65b34a8e8e04244cc4f84e47d0028882872b2280";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5458502/vicinae-1.3.0.xpi";
+      sha256 = "e2bc4ab09526c1e3fd5669846af2238e9cd828dadb8c3d0c980c7fc7964703eb";
       meta = with lib;
       {
         homepage = "https://vicinae.com";
         description = "Connects to the Vicinae desktop app to search and switch browser tabs from the launcher.";
         license = licenses.mit;
-        mozPermissions = [ "nativeMessaging" "tabs" ];
+        mozPermissions = [ "nativeMessaging" "tabs" "storage" ];
         platforms = platforms.all;
       };
     };
