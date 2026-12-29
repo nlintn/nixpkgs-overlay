@@ -12,8 +12,8 @@
     "type": "git"
   },
   "https://github.com/ej-shafran/compile-mode.nvim": {
-    "narHash": "sha256-nWXAFC4uabTWdcxDMDV6aixqtZC5vJjzMD0tAE+fFuI=",
-    "rev": "e8e680b542625a856282b6e16ac9b793e25e1427",
+    "narHash": "sha256-RZrqs+IPsoaTLt0NNFgeEgaag5CTIFqyLp0N9IdRL/s=",
+    "rev": "4f5e937ef7a00bb02b467f25a47f60e77514d86a",
     "submodules": false,
     "type": "git"
   },
